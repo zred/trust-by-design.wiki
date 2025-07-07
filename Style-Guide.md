@@ -118,5 +118,3 @@ This guide helps us communicate security **clearly**, **consistently**, and **cr
 > _A secure team starts with shared understanding._
 
 ---
-
-_Trust by Design_ · v1.0 · © 2025 TVI
